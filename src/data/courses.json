@@ -6,25 +6,29 @@
       "id": "ml-causal-finanzas",
       "title": "Machine Learning Causal aplicado a Finanzas",
       "institution": "CUGDL · Universidad de Guadalajara",
-      "level": "Licenciatura / Posgrado",
-      "term": "Curso vigente",
-      "summary": "Curso orientado a la integración de inferencia causal y aprendizaje automático para el análisis empírico en economía financiera, evaluación de políticas y toma de decisiones basada en datos.",
+      "level": "Curso de 20 semanas",
+      "term": "Python · pandas · statsmodels · scikit-learn · DoWhy · EconML",
+      "summary": "Curso centrado en una tesis central: el Machine Learning mejora la estimación, pero no sustituye al diseño de identificación. Combina fundamentos probabilísticos, econometría causal clásica y métodos modernos de ML causal aplicados a fraude, riesgo de crédito, pruebas A/B y decisiones financieras.",
       "syllabus": [
         {
-          "unit": "Módulo 1",
-          "topic": "Fundamentos de inferencia causal y resultados potenciales (Rubin Causal Model)"
+          "unit": "Introducción · Predecir no es intervenir",
+          "topic": "Preguntas financieras causales, predicción vs. causalidad y mapa del proyecto",
+          "details": "Diferencia entre predecir riesgo y diseñar intervenciones; el rol del diseño de identificación frente al ML."
         },
         {
-          "unit": "Módulo 2",
-          "topic": "Regularización, árboles de decisión y métodos de ensamblado en datos financieros"
+          "unit": "Parte I · Repaso de probabilidad y estadística (Caps. 1–4 · Ses. 1–3)",
+          "topic": "Bayes en fraude e incumplimiento, variables aleatorias, intervalos de confianza y pruebas de hipótesis",
+          "details": "Incluye Aplicación Financiera I: detección de fraude con teorema de Bayes e inferencia sobre rendimientos medios."
         },
         {
-          "unit": "Módulo 3",
-          "topic": "Double/Debiased Machine Learning (DML) y estimación de efectos heterogéneos (Causal Forests)"
+          "unit": "Parte II · Inferencia causal con econometría (Caps. 5–15 · Ses. 5–27)",
+          "topic": "Contrafactuales, pruebas A/B, grafos causales (DAGs), colisionadores, regresión, IV, RDD y DiD",
+          "details": "Cubre sesgo de selección, variable omitida, variables instrumentales, regresión discontinua en puntajes de crédito, diferencias en diferencias y Aplicación Financiera II."
         },
         {
-          "unit": "Módulo 4",
-          "topic": "Aplicaciones empíricas en mercados financieros, riesgo de crédito y evaluación de choques"
+          "unit": "Parte III · Introducción al ML causal (Caps. 16–21 · Ses. 29–37)",
+          "topic": "Árboles y bosques, proceso causal en 4 pasos con DoWhy, aprendices S y T, DML y bosques causales",
+          "details": "Estimación de efectos heterogéneos por cliente, cross-fitting, refutaciones y Aplicación Financiera III como trabajo final."
         }
       ],
       "resources": [
@@ -56,14 +60,15 @@
     }
   ],
   "book": {
-    "title": "[TÍTULO_DEL_LIBRO]",
+    "title": "Machine Learning Causal aplicado a Finanzas (Libro en desarrollo)",
     "status": "En desarrollo",
-    "description": "Libro interactivo de acceso abierto en construcción sobre métodos computacionales, economía cuantitativa y aprendizaje automático aplicado, diseñado como material de apoyo para estudiantes e investigadores.",
-    "repoUrl": "[ENLACE_REPO_LIBRO]",
-    "repoLabel": "Ver repositorio en GitHub",
+    "description": "Libro interactivo de acceso abierto diseñado con rutas de lectura para un curso de 20 semanas y autoestudio. Abarca 21 capítulos en tres partes (Probabilidad y estadística, Inferencia causal con econometría e Introducción al ML causal) más 7 apéndices (guía de trabajo final, entorno Python, datos, glosario español–inglés, soluciones y extensiones).",
+    "repoUrl": "https://rvgomezdiaz.github.io/mlcausal/",
+    "repoLabel": "Abrir libro en línea",
     "topics": [
-      "Código reproducible",
-      "Notebooks interactivos",
+      "21 capítulos · 3 partes + 7 apéndices",
+      "Python · DoWhy · EconML · scikit-learn",
+      "Notebooks de aplicación financiera",
       "Acceso abierto"
     ]
   }

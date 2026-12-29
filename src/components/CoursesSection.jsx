@@ -110,9 +110,14 @@ export default function CoursesSection({ data }) {
                               <p className="text-xs font-semibold text-[#1B365D]">
                                 {item.unit}
                               </p>
-                              <p className="mt-1 text-sm text-slate-700 leading-snug">
+                              <p className="mt-1 text-sm font-medium text-slate-800 leading-snug">
                                 {item.topic}
                               </p>
+                              {item.details && (
+                                <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">
+                                  {item.details}
+                                </p>
+                              )}
                             </div>
                           ))}
                         </div>
