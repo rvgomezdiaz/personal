@@ -1,0 +1,70 @@
+{
+  "institution": "Centro Universitario de Guadalajara (CUGDL - Universidad de Guadalajara)",
+  "sectionIntro": "Materiales docentes, programas de estudio, notas de clase y proyectos de código abierto desarrollados exclusivamente para la labor docente en el Centro Universitario de Guadalajara (CUGDL).",
+  "courses": [
+    {
+      "id": "ml-causal-finanzas",
+      "title": "Machine Learning Causal aplicado a Finanzas",
+      "institution": "CUGDL · Universidad de Guadalajara",
+      "level": "Licenciatura / Posgrado",
+      "term": "Curso vigente",
+      "summary": "Curso orientado a la integración de inferencia causal y aprendizaje automático para el análisis empírico en economía financiera, evaluación de políticas y toma de decisiones basada en datos.",
+      "syllabus": [
+        {
+          "unit": "Módulo 1",
+          "topic": "Fundamentos de inferencia causal y resultados potenciales (Rubin Causal Model)"
+        },
+        {
+          "unit": "Módulo 2",
+          "topic": "Regularización, árboles de decisión y métodos de ensamblado en datos financieros"
+        },
+        {
+          "unit": "Módulo 3",
+          "topic": "Double/Debiased Machine Learning (DML) y estimación de efectos heterogéneos (Causal Forests)"
+        },
+        {
+          "unit": "Módulo 4",
+          "topic": "Aplicaciones empíricas en mercados financieros, riesgo de crédito y evaluación de choques"
+        }
+      ],
+      "resources": [
+        {
+          "type": "syllabus",
+          "label": "Programa del curso (Syllabus PDF)",
+          "url": "[ENLACE_SYLLABUS]",
+          "isPlaceholder": true
+        },
+        {
+          "type": "notes",
+          "label": "Notas de clase",
+          "url": "[ENLACE_NOTAS_CLASE]",
+          "isPlaceholder": true
+        },
+        {
+          "type": "datasets",
+          "label": "Datasets del curso",
+          "url": "[ENLACE_DATASETS]",
+          "isPlaceholder": true
+        },
+        {
+          "type": "notebooks",
+          "label": "Notebooks y código (GitHub / Colab)",
+          "url": "[ENLACE_NOTEBOOKS]",
+          "isPlaceholder": true
+        }
+      ]
+    }
+  ],
+  "book": {
+    "title": "[TÍTULO_DEL_LIBRO]",
+    "status": "En desarrollo",
+    "description": "Libro interactivo de acceso abierto en construcción sobre métodos computacionales, economía cuantitativa y aprendizaje automático aplicado, diseñado como material de apoyo para estudiantes e investigadores.",
+    "repoUrl": "[ENLACE_REPO_LIBRO]",
+    "repoLabel": "Ver repositorio en GitHub",
+    "topics": [
+      "Código reproducible",
+      "Notebooks interactivos",
+      "Acceso abierto"
+    ]
+  }
+}

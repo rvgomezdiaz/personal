@@ -1,0 +1,116 @@
+{
+  "categories": [
+    { "id": "all", "label": "Todas" },
+    { "id": "articulos", "label": "Artículos" },
+    { "id": "capitulos", "label": "Capítulos de libro" },
+    { "id": "working-papers", "label": "Working Papers" },
+    { "id": "presentaciones", "label": "Presentaciones en congresos" }
+  ],
+  "items": [
+    {
+      "id": "why-does-theft-oscillate-2026",
+      "category": "articulos",
+      "year": 2026,
+      "title": "Why Does Theft Oscillate in Guadalajara? Evidence of Adaptive Behavior",
+      "coauthors": "",
+      "venue": "XII Congreso de Economía y Políticas Públicas sobre México (Universidad Iberoamericana)",
+      "award": "2.º lugar al mejor artículo, XII Congreso de Economía y Políticas Públicas sobre México (Universidad Iberoamericana)",
+      "abstract": "",
+      "links": {
+        "pdf": "",
+        "doi": "",
+        "code": "",
+        "presentation": ""
+      },
+      "visible": true
+    },
+    {
+      "id": "inseguridad-juegos-evolutivos-2022",
+      "category": "articulos",
+      "year": 2022,
+      "title": "Inseguridad y juegos evolutivos",
+      "coauthors": "",
+      "venue": "",
+      "award": "",
+      "abstract": "",
+      "links": {
+        "pdf": "",
+        "doi": "",
+        "code": "",
+        "presentation": ""
+      },
+      "visible": true
+    },
+    {
+      "id": "impacto-covid19-incidencia-delictiva-2021",
+      "category": "articulos",
+      "year": 2021,
+      "title": "El impacto de la pandemia por COVID-19 sobre la incidencia delictiva: Evidencia para México y zonas metropolitanas",
+      "coauthors": "",
+      "venue": "",
+      "award": "",
+      "abstract": "",
+      "links": {
+        "pdf": "",
+        "doi": "",
+        "code": "",
+        "presentation": ""
+      },
+      "visible": true
+    },
+    {
+      "_comentario": "EJEMPLO PLACEHOLDER (Capítulos de libro): Cambia 'visible' a true y completa los campos para mostrarlo en la web.",
+      "id": "ejemplo-capitulo-libro",
+      "category": "capitulos",
+      "year": 2025,
+      "title": "[Ejemplo] Título del capítulo de libro",
+      "coauthors": "Raúl Vladimir Gómez Díaz, Coautor(a)",
+      "venue": "En: Título del libro editado (Editorial)",
+      "award": "",
+      "abstract": "",
+      "links": {
+        "pdf": "",
+        "doi": "",
+        "code": "",
+        "presentation": ""
+      },
+      "visible": false
+    },
+    {
+      "_comentario": "EJEMPLO PLACEHOLDER (Working Papers): Cambia 'visible' a true y completa los campos para mostrarlo en la web.",
+      "id": "ejemplo-working-paper",
+      "category": "working-papers",
+      "year": 2026,
+      "title": "[Ejemplo] Título del Working Paper",
+      "coauthors": "Raúl Vladimir Gómez Díaz",
+      "venue": "Documento de trabajo · CUGDL, Universidad de Guadalajara",
+      "award": "",
+      "abstract": "",
+      "links": {
+        "pdf": "",
+        "doi": "",
+        "code": "",
+        "presentation": ""
+      },
+      "visible": false
+    },
+    {
+      "_comentario": "EJEMPLO PLACEHOLDER (Presentaciones en congresos): Cambia 'visible' a true y completa los campos para mostrarlo en la web.",
+      "id": "ejemplo-presentacion-congreso",
+      "category": "presentaciones",
+      "year": 2026,
+      "title": "[Ejemplo] Título de la ponencia presentada en congreso",
+      "coauthors": "Raúl Vladimir Gómez Díaz",
+      "venue": "Nombre del congreso o seminario, Ciudad",
+      "award": "",
+      "abstract": "",
+      "links": {
+        "pdf": "",
+        "doi": "",
+        "code": "",
+        "presentation": ""
+      },
+      "visible": false
+    }
+  ]
+}

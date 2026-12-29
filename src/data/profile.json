@@ -1,0 +1,99 @@
+{
+  "name": "Dr. Raúl Vladimir Gómez Díaz",
+  "shortName": "R. V. Gómez Díaz",
+  "subtitle": "Profesor-investigador en Economía | CUGDL (Universidad de Guadalajara) y Universidad Panamericana",
+  "links": [
+    {
+      "id": "email",
+      "label": "Correo",
+      "value": "raul.gomez@academicos.udg.mx",
+      "href": "mailto:raul.gomez@academicos.udg.mx",
+      "isPlaceholder": false
+    },
+    {
+      "id": "orcid",
+      "label": "ORCID",
+      "value": "0000-0003-0862-2106",
+      "href": "https://orcid.org/0000-0003-0862-2106",
+      "isPlaceholder": false
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "value": "[ENLACE_GITHUB]",
+      "href": "[ENLACE_GITHUB]",
+      "isPlaceholder": true
+    },
+    {
+      "id": "scholar",
+      "label": "Google Scholar",
+      "value": "[ENLACE_SCHOLAR]",
+      "href": "[ENLACE_SCHOLAR]",
+      "isPlaceholder": true
+    },
+    {
+      "id": "cv",
+      "label": "CV (PDF)",
+      "value": "[ENLACE_CV]",
+      "href": "[ENLACE_CV]",
+      "isPlaceholder": true
+    }
+  ],
+  "intro": [
+    "Soy Doctor en Estudios Económicos y Maestro en Economía por la Universidad de Guadalajara. Actualmente soy profesor-investigador en el Departamento de Crecimiento Económico, Producción y Consumo Responsable del Centro Universitario de Guadalajara (CUGDL, UDG) y docente en la Facultad de Ciencias Económicas y Empresariales de la Universidad Panamericana, Campus Guadalajara.",
+    "Mi trabajo combina la teoría económica con métodos computacionales para analizar fenómenos complejos, desde la dinámica del delito hasta aplicaciones en finanzas."
+  ],
+  "researchLines": [
+    "Economía del crimen",
+    "Teoría de juegos evolutiva y poblacional",
+    "Métodos cuantitativos y finanzas",
+    "Aprendizaje automático y por refuerzo aplicado a la economía"
+  ],
+  "featured": [
+    {
+      "id": "featured-paper",
+      "eyebrow": "Publicación premiada",
+      "title": "Why Does Theft Oscillate in Guadalajara? Evidence of Adaptive Behavior",
+      "year": 2026,
+      "badge": "2.º lugar al mejor artículo · XII Congreso de Economía y Políticas Públicas sobre México (Universidad Iberoamericana)",
+      "description": "Análisis de la dinámica oscilatoria del robo en Guadalajara mediante modelos de comportamiento adaptativo.",
+      "targetSection": "publicaciones",
+      "ctaLabel": "Ver en Publicaciones"
+    },
+    {
+      "id": "featured-open",
+      "eyebrow": "Proyecto abierto y docencia",
+      "title": "Libro interactivo en desarrollo en GitHub y Machine Learning Causal aplicado a Finanzas",
+      "year": null,
+      "badge": "Acceso abierto · CUGDL",
+      "description": "Repositorio abierto del libro en desarrollo junto con programa, notas de clase, datasets y notebooks del curso en el CUGDL.",
+      "targetSection": "cursos",
+      "ctaLabel": "Ir a Cursos y Materiales"
+    }
+  ],
+  "biography": {
+    "title": "Semblanza académica",
+    "subtitle": "Texto formal en tercera persona para consulta institucional y programas de congresos.",
+    "paragraphs": [
+      "El Dr. Raúl Vladimir Gómez Díaz es Licenciado en Economía, Maestro en Economía y Doctor en Estudios Económicos por la Universidad de Guadalajara. Actualmente se desempeña como profesor-investigador asociado en el Departamento de Crecimiento Económico, Producción y Consumo Responsable del Centro Universitario de Guadalajara (CUGDL) de la Universidad de Guadalajara, y también imparte docencia en la Facultad de Ciencias Económicas y Empresariales de la Universidad Panamericana, Campus Guadalajara.",
+      "Sus líneas de investigación se centran en la teoría de juegos —con énfasis en juegos evolutivos y poblacionales—, la economía del crimen, los métodos cuantitativos y finanzas, así como el aprendizaje automático y por refuerzo aplicado a la economía. En reconocimiento a su labor de investigación, obtuvo el segundo lugar al mejor artículo en el XII Congreso de Economía y Políticas Públicas sobre México, organizado por la Universidad Iberoamericana, por su trabajo \"Why Does Theft Oscillate in Guadalajara? Evidence of Adaptive Behavior\"."
+    ],
+    "affiliations": [
+      {
+        "institution": "Centro Universitario de Guadalajara (CUGDL), Universidad de Guadalajara",
+        "role": "Profesor-investigador asociado",
+        "department": "Departamento de Crecimiento Económico, Producción y Consumo Responsable"
+      },
+      {
+        "institution": "Universidad Panamericana, Campus Guadalajara",
+        "role": "Docente",
+        "department": "Facultad de Ciencias Económicas y Empresariales"
+      }
+    ],
+    "education": [
+      "Doctorado en Estudios Económicos — Universidad de Guadalajara",
+      "Maestría en Economía — Universidad de Guadalajara",
+      "Licenciatura en Economía — Universidad de Guadalajara"
+    ]
+  }
+}
